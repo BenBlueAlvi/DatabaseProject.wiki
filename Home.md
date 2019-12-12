@@ -13,7 +13,7 @@ follow the same steps as for a group, but next to the assigned task box.
 click the hire button below the desired employee at the bottom of the page.
 * To accept a new Project,
 click the Accept button below the project.
- NOTE: projects right now auto-complete, as we are still in beta.
+ NOTE: projects right now are not finishable, as we are still in beta.
 * To see the tasks a project has,
 click 'expand' under the project in the projects section.
 * To see the tasks a proposed project has,
